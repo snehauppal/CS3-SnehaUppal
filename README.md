@@ -11,6 +11,10 @@ In this investigation, you will be attempting to classify the images of scanned 
 
 # GitHub Repository: 
 https://github.com/snehauppal/CS3-SnehaUppal/tree/main
+# Order to run scripts: 
+1. 1_Cleaning_EDA_Script.ipynb 
+2. 2_Build_and_Test_Model (1).ipynb
+
 
 # References:
 [1] Smarthistory, “Understanding art, an introduction.” [Online]. Available: https://smarthistory.org/introduction-to-art-historical-analysis/
